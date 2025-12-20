@@ -1,0 +1,29 @@
+# IDE Files
+.idea/
+.vscode/
+*.iml
+*.swp
+*.DS_Store
+
+# Java / Spring Boot (Backend)
+backend/target/
+backend/build/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+backend/*.log
+backend/help.md
+
+# Android (Mobile)
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/*.iml
+
+# Python / Scripts
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
